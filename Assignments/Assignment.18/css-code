@@ -1,0 +1,90 @@
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header, footer {
+    background-color: #131c75;
+    color: white;
+    text-align: center;
+    width: 100%;
+    max-width: 700px;
+}
+
+header {
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+main {
+    width: 100%;
+    max-width: 550px;
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+caption {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #eef1f7;
+    text-align: center;
+}
+
+fieldset {
+    border: 1px solid #999;
+    padding: 15px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 240px;
+    padding: 4px;
+}
+
+textarea {
+    width: 85%;
+    height: 65px;
+    padding: 4px;
+}
+
+button {
+    padding: 4px 10px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+footer {
+    padding: 12px 0;
+    font-size: 14px;
+}
