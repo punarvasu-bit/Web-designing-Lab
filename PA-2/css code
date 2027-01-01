@@ -1,0 +1,98 @@
+body {
+    font-family: Arial;
+    background-color: #FFF7FA;
+    margin: 20px;
+    text-align: center;
+}
+
+/* Header section */
+.header {
+    background-color: #D94F83;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+
+
+
+h2 {
+    color: #333333;
+    margin-top: 25px;
+}
+
+.subtitle {
+    color: gray;
+    margin-bottom: 25px;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 10px;
+}
+
+
+.card {
+    background-color: white;
+    width: 25%;
+    padding: 15px 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #DDDDDD;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.card h3 {
+    color: #D94F83;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+.card h4 {
+    color: #333333;
+    font-size: 16px;
+    font-weight: normal;
+    margin: 8px;
+}
+
+
+.card p {
+    color: gray;
+    font-size: 14px;
+    margin: 8px;
+}
+
+
+.card a {
+    background-color: #D94F83;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    width: 85%;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 10px;
+}
