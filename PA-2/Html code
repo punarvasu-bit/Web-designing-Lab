@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Faculty Members</title>
+    <link rel="stylesheet" href="style5.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>OUR FACULTY MEMBERS</h1>
+        
+    </div>
+
+    <h2>Meet Our Experienced Faculty Team</h2>
+
+    <p class="subtitle">
+        Dedicated educators shaping tomorrow's leaders
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/40072144/pexels-photo-40072144.jpeg">
+            <h3>Dr. Rahul Sharma</h3>
+            <h4>Professor</h4>
+            <p>Computer Science</p>
+            <p>rahul@college.com</p> 
+            <a href="#">Know More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/29995889/pexels-photo-29995889.jpeg">
+            <h3>Dr. Priya Mishra</h3>
+            <h4>Associate Professor</h4>
+            <p>Information Technology</p>
+            <p>priya@college.com</p>
+            <a href="#">Know More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/17218597/pexels-photo-17218597.png">
+            <h3>Dr. Amit Kumar</h3>
+            <h4>Assistant Professor</h4>
+            <p>Electronics</p>
+            <p>amit@college.com</p>
+            <a href="#">Know More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/40020328/pexels-photo-40020328.jpeg">
+            <h3>Dr. Neha Singh</h3>
+            <h4>Professor</h4>
+            <p>Mathematics</p>
+            <p>neha@college.com</p>
+            <a href="#">Know More</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+<hr>
+<p>Name: Punarvasu</p>
+<p> Roll no. : 2026B01010072
+</p>  
+
+
